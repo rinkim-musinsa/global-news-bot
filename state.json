@@ -5,12 +5,25 @@
  "last_daily": "2026-10-28",
  "last_monthly": "2026-12",
  "last_weekly": "2026-W51",
- "pending": [],
+ "pending": [
+  {
+   "also": [],
+   "category": "④ 패션·리테일 노사이슈",
+   "country": "JP",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1mQmxaYjFHUXdNSVI5QUdGdE04Sk1EQ0FqQzc5bE5SN2xVcmJsaWFmUlBlX0R5NUNzWkNGS1QwUnhUSko1RE1hSjAyLTc0eC1saFZsVU9ORGozcDNlaHpJcGxHYzFCMWRuTGs5QmRmUGhRUFUyOVZ0UA?oc=5",
+   "published": "2026-12-20T06:07:40+09:00",
+   "query": "\"Nike\" (ストライキ OR 集団訴訟)",
+   "source": "Oui Speak Fashion",
+   "title": "ナイキ（Nike）のフランス従業員、価値分配ボーナスを求め年末商戦中に再びストライキへ"
+  }
+ ],
  "seen": {
+  "t:ナイキnikeのフランス従業員価値分配ボーナスを求め年末商戦中に再びストライキへ": "2026-12-20T08:48:47.559633+09:00",
   "t:ナイキの従業員らは土曜日に再びストライキを行う考えを示している": "2026-12-18T08:29:39.661826+09:00",
   "t:罷工政局不穩夾擊孟加拉成衣業zarahm等品牌加速轉單印度接最多國際": "2026-11-28T10:22:03.507482+09:00"
  },
  "sent_kind": {
+  "t:ナイキnikeのフランス従業員価値分配ボーナスを求め年末商戦中に再びストライキへ": "긴급",
   "t:ナイキの従業員らは土曜日に再びストライキを行う考えを示している": "긴급",
   "t:罷工政局不穩夾擊孟加拉成衣業zarahm等品牌加速轉單印度接最多國際": "긴급"
  }
